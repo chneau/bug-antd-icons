@@ -1,0 +1,7 @@
+node_modules
+dist
+out
+build
+chromium
+chromium.zip
+.DS_Store

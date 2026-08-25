@@ -1,0 +1,28 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "Preserve",
+		"moduleResolution": "bundler",
+		"jsx": "react-jsx",
+		"allowJs": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noUncheckedIndexedAccess": true,
+		"noFallthroughCasesInSwitch": true,
+		"noEmit": true,
+		"incremental": true,
+		"tsBuildInfoFile": "./node_modules/.tmp/tsconfig.tsbuildinfo",
+		"resolveJsonModule": true,
+		"esModuleInterop": true,
+		"types": ["bun"]
+		// "paths": {
+		// 	"@ant-design/icons-svg/lib/*": [
+		// 		"./node_modules/@ant-design/icons-svg/es/*"
+		// 	]
+		// }
+	},
+	"exclude": ["dist", "node_modules", "chromium"]
+}
